@@ -113,6 +113,23 @@
 		6EB984BF2B0EBF790021CA1D /* TagsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB984BB2B0EBF790021CA1D /* TagsCell.swift */; };
 		6EB984C02B0EBF790021CA1D /* FieldsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB984BC2B0EBF790021CA1D /* FieldsCell.swift */; };
 		6EB984C12B0EBF790021CA1D /* TagsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 6EB984BD2B0EBF790021CA1D /* TagsCell.xib */; };
+		7BD99B882EE9B88800769524 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99B872EE9B88500769524 /* MenuView.swift */; };
+		7BD99BB62EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BB72EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BB82EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BB92EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BBA2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BBB2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BBC2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BBD2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */; };
+		7BD99BBF2EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC02EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC12EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC22EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC32EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC42EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC52EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
+		7BD99BC62EE9C07500769524 /* OpenMenuCardCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */; };
 		942186882D673B6A00B04DCE /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 942186872D673B6A00B04DCE /* Localizable.xcstrings */; };
 		9421868B2D673BAB00B04DCE /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9421868A2D673BA600B04DCE /* Constants.swift */; };
 		9494EF552D6F58FB00E2A9BC /* NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9494EF542D6F58FA00E2A9BC /* NotificationDelegate.swift */; };
@@ -207,6 +224,9 @@
 		6EB984BB2B0EBF790021CA1D /* TagsCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TagsCell.swift; sourceTree = "<group>"; };
 		6EB984BC2B0EBF790021CA1D /* FieldsCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FieldsCell.swift; sourceTree = "<group>"; };
 		6EB984BD2B0EBF790021CA1D /* TagsCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TagsCell.xib; sourceTree = "<group>"; };
+		7BD99B872EE9B88500769524 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMenuCardCell.swift; sourceTree = "<group>"; };
+		7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OpenMenuCardCell.xib; sourceTree = "<group>"; };
 		942186872D673B6A00B04DCE /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		9421868A2D673BA600B04DCE /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		9494EF542D6F58FA00E2A9BC /* NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDelegate.swift; sourceTree = "<group>"; };
@@ -320,6 +340,8 @@
 		4445FD252A313AA3003D39C7 /* Cards */ = {
 			isa = PBXGroup;
 			children = (
+				7BD99BB52EE9C02A00769524 /* OpenMenuCardCell.swift */,
+				7BD99BBE2EE9C07500769524 /* OpenMenuCardCell.xib */,
 				4454148029B78D350009D58D /* InitializeSDKCardCell.swift */,
 				4454148129B78D350009D58D /* InitializeSDKCardCell.xib */,
 				442A6E7C29BEA535004A9CBA /* ShowConversationCardCell.swift */,
@@ -405,6 +427,7 @@
 		4498392729832ED700B8196C /* HelloWorld */ = {
 			isa = PBXGroup;
 			children = (
+				7BD99B872EE9B88500769524 /* MenuView.swift */,
 				4498392829832ED700B8196C /* AppDelegate.swift */,
 				4498392A29832ED700B8196C /* SceneDelegate.swift */,
 				4498392C29832ED700B8196C /* MainViewController.swift */,
@@ -850,6 +873,7 @@
 				445FA59D2A32236A00758AF9 /* SharpSans-No1-Medium.otf in Resources */,
 				445FA5A12A32242700758AF9 /* RegisterPushCardCell.xib in Resources */,
 				445FA5942A32215300758AF9 /* Main.storyboard in Resources */,
+				7BD99BC42EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				445FA5912A32209500758AF9 /* ShowConversationCardCell.xib in Resources */,
 				445FA58D2A32208800758AF9 /* Assets.xcassets in Resources */,
 			);
@@ -863,6 +887,7 @@
 				4445FD2D2A313AE9003D39C7 /* InitializeSDKCardCell.xib in Resources */,
 				44C386AF29F090E500E5FAFF /* SharpSans-No1-Bold.otf in Resources */,
 				44C386B029F090E700E5FAFF /* SharpSans-No1-Medium.otf in Resources */,
+				7BD99BC02EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				449DF7CE29E4BA200024825E /* Assets.xcassets in Resources */,
 				449DF7E029E4BF810024825E /* Main.storyboard in Resources */,
 				449DF7E929E61B400024825E /* AuthenticationCell.xib in Resources */,
@@ -875,6 +900,7 @@
 			files = (
 				44B2833329BEE32D00D85A34 /* ShowConversationCardCell.xib in Resources */,
 				4454148329B78D350009D58D /* InitializeSDKCardCell.xib in Resources */,
+				7BD99BBF2EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				44C6A09C299D428B00B9AC9C /* SharpSans-No1-Bold.otf in Resources */,
 				44CC6EAC2A3142A8005AEF84 /* Assets.xcassets in Resources */,
 				44C6A09E299D4DA100B9AC9C /* SharpSans-No1-Medium.otf in Resources */,
@@ -890,6 +916,7 @@
 				4445FD2C2A313AE7003D39C7 /* InitializeSDKCardCell.xib in Resources */,
 				44A9BC4D2A0A911D008BF286 /* SharpSans-No1-Medium.otf in Resources */,
 				44C9E3A92A0BD6B800FDA5FC /* ShowUnreadCountCell.xib in Resources */,
+				7BD99BC12EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				44A9BC472A0A9026008BF286 /* Main.storyboard in Resources */,
 				44CC6EAB2A3142A8005AEF84 /* Assets.xcassets in Resources */,
 				44A9BC4C2A0A911A008BF286 /* SharpSans-No1-Bold.otf in Resources */,
@@ -904,6 +931,7 @@
 				4445FD2B2A313AE6003D39C7 /* InitializeSDKCardCell.xib in Resources */,
 				44B1500B2A1C93A600CC9FDF /* SharpSans-No1-Medium.otf in Resources */,
 				44B150062A1C932A00CC9FDF /* Main.storyboard in Resources */,
+				7BD99BC22EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				44B1500D2A1C93DB00CC9FDF /* PageViewCardCell.xib in Resources */,
 				44B1500A2A1C93A400CC9FDF /* SharpSans-No1-Bold.otf in Resources */,
 				44CC6EAA2A3142A7005AEF84 /* Assets.xcassets in Resources */,
@@ -918,6 +946,7 @@
 				4445FD2A2A313AE6003D39C7 /* InitializeSDKCardCell.xib in Resources */,
 				44B1504A2A1CA21600CC9FDF /* ClickableLinksCardCell.xib in Resources */,
 				44B150452A1CA1E500CC9FDF /* SharpSans-No1-Bold.otf in Resources */,
+				7BD99BC32EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				44B150462A1CA1E800CC9FDF /* SharpSans-No1-Medium.otf in Resources */,
 				44CC6EA92A3142A7005AEF84 /* Assets.xcassets in Resources */,
 				44B150312A1CA19800CC9FDF /* Main.storyboard in Resources */,
@@ -934,6 +963,7 @@
 				6EB984C12B0EBF790021CA1D /* TagsCell.xib in Resources */,
 				6E2E21562B0EB35400BA7C4F /* SharpSans-No1-Bold.otf in Resources */,
 				6E2E21572B0EB35400BA7C4F /* SharpSans-No1-Medium.otf in Resources */,
+				7BD99BC52EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				6E2E21582B0EB35400BA7C4F /* Assets.xcassets in Resources */,
 				6EB984BE2B0EBF790021CA1D /* FieldsCell.xib in Resources */,
 			);
@@ -953,6 +983,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7BD99BC62EE9C07500769524 /* OpenMenuCardCell.xib in Resources */,
 				986CC3C22EB26DAF00F21F2B /* InitializeSDKCardCell.xib in Resources */,
 				986CC3C42EB26DBC00F21F2B /* ShowConversationCardCell.xib in Resources */,
 				986CC4072EB37A8C00F21F2B /* Assets.xcassets in Resources */,
@@ -968,6 +999,7 @@
 			files = (
 				445FA58C2A32208600758AF9 /* UIViewController+Extension.swift in Sources */,
 				445FA59F2A3223E300758AF9 /* RegisterPushCardCell.swift in Sources */,
+				7BD99BB92EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				445FA5902A32209200758AF9 /* ShowConversationCardCell.swift in Sources */,
 				445FA57F2A321F3B00758AF9 /* MainViewController.swift in Sources */,
 				445FA57B2A321F3B00758AF9 /* AppDelegate.swift in Sources */,
@@ -982,6 +1014,7 @@
 			files = (
 				44CC6EA42A313F00005AEF84 /* UIViewController+Extension.swift in Sources */,
 				449DF7D029E4BA200024825E /* AppDelegate.swift in Sources */,
+				7BD99BBD2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				4445FD362A313CB5003D39C7 /* InitializeSDKCardCell.swift in Sources */,
 				4445FD312A313AED003D39C7 /* ShowConversationCardCell.swift in Sources */,
 				449DF7EB29E61B720024825E /* AuthenticationCell.swift in Sources */,
@@ -995,7 +1028,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				442A6E7E29BEA535004A9CBA /* ShowConversationCardCell.swift in Sources */,
+				7BD99B882EE9B88800769524 /* MenuView.swift in Sources */,
 				4498392D29832ED700B8196C /* MainViewController.swift in Sources */,
+				7BD99BB82EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				4498392929832ED700B8196C /* AppDelegate.swift in Sources */,
 				44CC6EA32A313F00005AEF84 /* UIViewController+Extension.swift in Sources */,
 				4454148229B78D350009D58D /* InitializeSDKCardCell.swift in Sources */,
@@ -1009,6 +1044,7 @@
 			files = (
 				44CC6EA52A313F00005AEF84 /* UIViewController+Extension.swift in Sources */,
 				44A9BC182A0A8CF2008BF286 /* MainViewController.swift in Sources */,
+				7BD99BBC2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				4445FD372A313CB5003D39C7 /* InitializeSDKCardCell.swift in Sources */,
 				4445FD302A313AED003D39C7 /* ShowConversationCardCell.swift in Sources */,
 				44A9BC142A0A8CF2008BF286 /* AppDelegate.swift in Sources */,
@@ -1023,6 +1059,7 @@
 			files = (
 				44CC6EA62A313F00005AEF84 /* UIViewController+Extension.swift in Sources */,
 				44B14FF72A1C917500CC9FDF /* AppDelegate.swift in Sources */,
+				7BD99BB62EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				4445FD382A313CB6003D39C7 /* InitializeSDKCardCell.swift in Sources */,
 				4445FD2F2A313AEC003D39C7 /* ShowConversationCardCell.swift in Sources */,
 				44B14FF12A1C917500CC9FDF /* MainViewController.swift in Sources */,
@@ -1037,6 +1074,7 @@
 			files = (
 				44CC6EA72A313F00005AEF84 /* UIViewController+Extension.swift in Sources */,
 				4445FD2E2A313AEC003D39C7 /* ShowConversationCardCell.swift in Sources */,
+				7BD99BBA2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				4445FD392A313CB6003D39C7 /* InitializeSDKCardCell.swift in Sources */,
 				44B150362A1CA19800CC9FDF /* AppDelegate.swift in Sources */,
 				44B150322A1CA19800CC9FDF /* MainViewController.swift in Sources */,
@@ -1052,6 +1090,7 @@
 				6EB984BF2B0EBF790021CA1D /* TagsCell.swift in Sources */,
 				6E2E214A2B0EB35400BA7C4F /* UIViewController+Extension.swift in Sources */,
 				6E2E214C2B0EB35400BA7C4F /* InitializeSDKCardCell.swift in Sources */,
+				7BD99BBB2EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				6EB984C02B0EBF790021CA1D /* FieldsCell.swift in Sources */,
 				6E2E214D2B0EB35400BA7C4F /* ShowConversationCardCell.swift in Sources */,
 				6E2E21682B0EB43D00BA7C4F /* MainViewController.swift in Sources */,
@@ -1086,6 +1125,7 @@
 			files = (
 				986CC38A2EB26BA800F21F2B /* UIViewController+Extension.swift in Sources */,
 				986CC3C32EB26DB600F21F2B /* ShowConversationCardCell.swift in Sources */,
+				7BD99BB72EE9C03100769524 /* OpenMenuCardCell.swift in Sources */,
 				986CC3C12EB26DAA00F21F2B /* InitializeSDKCardCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1378,7 +1418,7 @@
 				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1407,7 +1447,7 @@
 				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

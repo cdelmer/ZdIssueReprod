@@ -7,6 +7,7 @@
 import UIKit
 import ZendeskSDK
 import ZendeskSDKMessaging
+import SwiftUI
 
 class MainViewController: UIViewController {
     
@@ -16,6 +17,7 @@ class MainViewController: UIViewController {
     @IBOutlet weak var tableView: UITableView!
     static let initializeCardCell = "InitializeCardCell"
     static let showConversationCardCell = "ShowConversationCardCell"
+    static let openMenuCardCell = "OpenMenuCardCell"
     var gradientLayer = CAGradientLayer()
     
     override func viewDidLoad() {
@@ -23,6 +25,7 @@ class MainViewController: UIViewController {
         styling()
         tableView.register(UINib(nibName: "InitializeSDKCardCell", bundle: nil), forCellReuseIdentifier: MainViewController.initializeCardCell)
         tableView.register(UINib(nibName: "ShowConversationCardCell", bundle: nil), forCellReuseIdentifier: MainViewController.showConversationCardCell)
+        tableView.register(UINib(nibName: "OpenMenuCardCell", bundle: nil), forCellReuseIdentifier: MainViewController.openMenuCardCell)
         tableView.dataSource = self
         tableView.delegate = self
         tableView.separatorColor = .clear
@@ -62,7 +65,7 @@ class MainViewController: UIViewController {
 extension MainViewController: UITableViewDelegate, UITableViewDataSource {
     
     func numberOfSections(in tableView: UITableView) -> Int {
-        2
+        3
     }
     
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
@@ -77,6 +80,9 @@ extension MainViewController: UITableViewDelegate, UITableViewDataSource {
         }
         if index == [0,1] {
             return presentCell(indexPath: indexPath)
+        }
+        if index == [0,2] {
+            return menuCell(indexPath: indexPath)
         }
         return UITableViewCell()
     }
@@ -121,7 +127,7 @@ extension MainViewController {
             // If table view fails to dequeue the cell we want (InitializeSDKCardCell) then show a dumb table view cell
             return UITableViewCell()
         }
-        cell.clickHandler = {[weak self] in
+        cell.clickHandler = { [weak self] in
             guard let self = self else { return }
 #warning("Basic conversation presentation via the navigation controller.")
             guard let viewController = Zendesk.instance?.messaging?.messagingViewController() else { return }
@@ -136,5 +142,31 @@ extension MainViewController {
 //            )
         }
         return cell
+    }
+
+    func menuCell(indexPath: IndexPath) -> UITableViewCell {
+        guard let cell = tableView.dequeueReusableCell(withIdentifier: MainViewController.openMenuCardCell, for: indexPath) as? OpenMenuCardCell else {
+            // If table view fails to dequeue the cell we want (InitializeSDKCardCell) then show a dumb table view cell
+            return UITableViewCell()
+        }
+        cell.clickHandler = { [weak self] in
+            guard let self = self else { return }
+
+            let menuViewController = self.getMenuViewController()
+            let menuNavigationController = UINavigationController(rootViewController: menuViewController)
+            self.present(menuNavigationController, animated: true)
+        }
+        return cell
+    }
+
+    func getMenuViewController() -> UIViewController {
+        let menuViewModel = MenuViewModel()
+        let menuViewController = UIHostingController(rootView: MenuView(menuViewModel: menuViewModel))
+
+        menuViewModel.openMenu = { [weak menuViewController] in
+            guard let messagingViewController = Zendesk.instance?.messaging?.messagingViewController() else { return }
+            menuViewController?.navigationController?.pushViewController(messagingViewController, animated: true)
+        }
+        return menuViewController
     }
 }
